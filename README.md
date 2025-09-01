@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @LovCAPONE
-- 👀 I am interested in bug fixing in code bases of any size and in any programming language.
+- 👀 I am interested in tools programming with an expertise in C#/.NET.
 - 📫 You can reach me at lweche159@gmail.com or on X @lovcapone
 
 <!---
