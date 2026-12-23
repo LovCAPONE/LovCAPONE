@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @LovCAPONE
-- 👀 I am interested in tools programming with an expertise in C#/.NET.
+- 👀 I am interested in tools creation with LLMs.
 
 <!---
 LovCAPONE/LovCAPONE is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
